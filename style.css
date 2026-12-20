@@ -552,3 +552,20 @@ footer p {
         transform: none;
     }
 }
+/* GREEN PARK RESIDENCE */
+
+.projekt-green {
+    margin-top: 40px;
+}
+
+.projekt-podglad.green-podglad {
+    background-image:
+        linear-gradient(
+            rgba(20, 45, 32, 0.4),
+            rgba(20, 45, 32, 0.6)
+        ),
+        url("./green-podglad.jpg");
+
+    background-size: cover;
+    background-position: center;
+}

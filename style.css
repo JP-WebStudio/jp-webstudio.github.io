@@ -568,4 +568,41 @@ footer p {
 
     background-size: cover;
     background-position: center;
+}/* EFEKTY PREMIUM PORTFOLIO */
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+
+    .projekt-podglad {
+        transition: transform 0.4s ease,
+                    filter 0.4s ease,
+                    box-shadow 0.4s ease;
+    }
+
+    .projekt-podglad:hover {
+        transform: scale(1.02);
+        filter: brightness(1.12);
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+    }
+
+    .karta {
+        transition: transform 0.3s ease,
+                    box-shadow 0.3s ease;
+    }
+
+    .karta:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+    }
+
+    .przycisk,
+    .kontakt-przycisk {
+        transition: transform 0.3s ease,
+                    box-shadow 0.3s ease;
+    }
+
+    .przycisk:hover,
+    .kontakt-przycisk:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    }
 }

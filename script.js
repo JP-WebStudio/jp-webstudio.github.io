@@ -24,3 +24,25 @@ if (
         obserwator.observe(element);
     });
 }
+// ANIMACJE PODCZAS PRZEWIJANIA
+
+if ("IntersectionObserver" in window) {
+    const revealObserver = new IntersectionObserver(
+        (entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("visible");
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        },
+        { threshold: 0.1 }
+    );
+
+    document.querySelectorAll(
+    "section h2, .faq-lista details, .projekt, .karta, .pakiet"
+    ).forEach((element) => {
+        element.classList.add("reveal");
+        revealObserver.observe(element);
+    });
+}

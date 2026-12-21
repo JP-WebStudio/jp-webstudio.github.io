@@ -1,10 +1,9 @@
-
 <!DOCTYPE html>
 <html lang="pl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="JP-WebStudio – portfolio stron internetowych dla branży nieruchomości.">
+    <meta name="description" content="JP-WebStudio – nowoczesne strony internetowe dla branży nieruchomości.">
     <title>JP-WebStudio | Nowoczesne strony internetowe</title>
     <link rel="stylesheet" href="style.css">
 
@@ -23,9 +22,297 @@
         #portfolio .projekt-opis {
             min-width: 0;
         }
+
+        /* CENNIK */
+
+        #oferta {
+            scroll-margin-top: 80px;
+        }
+
+        .oferta-wstep {
+            color: #94a3b8;
+            max-width: 700px;
+            line-height: 1.8;
+            margin: 20px 0 45px;
+        }
+
+        .pakiety {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 24px;
+        }
+
+        .pakiet {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            padding: 32px 26px;
+            border: 1px solid #26354c;
+            border-radius: 20px;
+            background: linear-gradient(145deg, #142034, #0b1220);
+            color: #f1f5f9;
+            transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+        }
+
+        .pakiet:hover {
+            transform: translateY(-7px);
+            border-color: #3b82f6;
+            box-shadow: 0 15px 40px rgba(37, 99, 235, 0.15);
+        }
+
+        .pakiet-premium {
+            border-color: #3b82f6;
+            box-shadow: 0 0 30px rgba(37, 99, 235, 0.15);
+        }
+
+        .pakiet-wyroznienie {
+            position: absolute;
+            top: -13px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #2563eb;
+            color: white;
+            padding: 6px 16px;
+            border-radius: 30px;
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            white-space: nowrap;
+        }
+
+        .pakiet-numer {
+            color: #60a5fa;
+            font-size: 12px;
+            letter-spacing: 2px;
+            font-weight: 700;
+        }
+
+        .pakiet h3 {
+            font-size: 25px;
+            margin: 16px 0 8px;
+        }
+
+        .pakiet-opis {
+            color: #94a3b8;
+            font-size: 14px;
+            line-height: 1.7;
+            min-height: 50px;
+        }
+
+        .pakiet-cena {
+            margin: 24px 0;
+            font-size: clamp(26px, 3vw, 40px);
+            font-weight: 700;
+            letter-spacing: -1px;
+            color: white;
+        }
+
+        .pakiet-cena small {
+            display: block;
+            color: #94a3b8;
+            font-size: 13px;
+            font-weight: 400;
+            letter-spacing: 0;
+            margin-bottom: 5px;
+        }
+
+        .pakiet-lista {
+            list-style: none;
+            padding: 22px 0;
+            margin: 0 0 20px;
+            border-top: 1px solid #26354c;
+            flex: 1;
+        }
+
+        .pakiet-lista li {
+            position: relative;
+            padding-left: 25px;
+            margin-bottom: 16px;
+            font-size: 14px;
+            line-height: 1.5;
+            color: #cbd5e1;
+        }
+
+        .pakiet-lista li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #60a5fa;
+            font-weight: bold;
+        }
+
+        .pakiet-przycisk {
+            display: block;
+            padding: 15px 12px;
+            text-align: center;
+            text-decoration: none;
+            border: 1px solid #3b82f6;
+            border-radius: 9px;
+            color: #93c5fd;
+            font-size: 14px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .pakiet-premium .pakiet-przycisk,
+        .pakiet-przycisk:hover {
+            background: #2563eb;
+            color: white;
+        }
+
+        .oferta-info {
+            text-align: center;
+            color: #94a3b8;
+            font-size: 13px;
+            line-height: 1.8;
+            margin-top: 35px;
+        }
+
+        /* FORMULARZ KONTAKTOWY */
+
+        #kontakt {
+            scroll-margin-top: 80px;
+        }
+
+        #kontakt .kontakt-box {
+            width: 100%;
+            max-width: 100%;
+            box-sizing: border-box;
+        }
+
+        .jp-form {
+            width: 100%;
+            max-width: 760px;
+            margin: 35px auto 0;
+            text-align: left;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .jp-form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .jp-form label {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            font-size: 14px;
+            font-weight: 500;
+            color: #e2e8f0;
+            min-width: 0;
+        }
+
+        .jp-form input,
+        .jp-form select,
+        .jp-form textarea {
+            box-sizing: border-box;
+            width: 100%;
+            padding: 16px;
+            background: #101a2b;
+            border: 1px solid #30415b;
+            border-radius: 10px;
+            color: #f1f5f9;
+            font-family: inherit;
+            font-size: 14px;
+            outline: none;
+            transition: 0.3s;
+            color-scheme: dark;
+        }
+
+        .jp-form input:focus,
+        .jp-form select:focus,
+        .jp-form textarea:focus {
+            border-color: #60a5fa;
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+        }
+
+        .jp-form input::placeholder,
+        .jp-form textarea::placeholder {
+            color: #8493a8;
+        }
+
+        .jp-form textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        .jp-form button {
+            width: 100%;
+            padding: 17px;
+            border: none;
+            border-radius: 10px;
+            background: linear-gradient(135deg, #2563eb, #6366f1);
+            color: white;
+            font-family: inherit;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .jp-form button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(37, 99, 235, 0.3);
+        }
+
+        .jp-form .jp-note {
+            font-size: 12px;
+            line-height: 1.7;
+            text-align: center;
+            color: #94a3b8;
+            margin: 0;
+        }
+
+        #jp-status {
+            color: #86efac;
+        }
+
+        @media (max-width: 900px) {
+            .pakiety {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+
+            .pakiet {
+                padding: 30px;
+            }
+
+            .pakiet-opis {
+                min-height: 0;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .pakiet {
+                padding: 25px;
+            }
+
+            nav .menu {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            .jp-form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .jp-form input,
+            .jp-form select,
+            .jp-form textarea {
+                font-size: 16px;
+            }
+        }
     </style>
 </head>
+
 <body>
+
+    <!-- MENU -->
 
     <nav>
         <a href="#" class="logo">JP<span>WebStudio</span></a>
@@ -34,9 +321,13 @@
             <a href="#">Start</a>
             <a href="#uslugi">Usługi</a>
             <a href="#portfolio">Portfolio</a>
+            <a href="#oferta">Oferta</a>
             <a href="#o-mnie">O mnie</a>
+            <a href="#kontakt">Kontakt</a>
         </div>
     </nav>
+
+    <!-- STRONA GŁÓWNA -->
 
     <header class="hero">
         <div class="hero-content">
@@ -51,6 +342,8 @@
             <a href="#portfolio" class="przycisk">Zobacz moje projekty</a>
         </div>
     </header>
+
+    <!-- USŁUGI -->
 
     <section id="uslugi">
         <span class="etykieta">CO TWORZĘ</span>
@@ -79,11 +372,13 @@
         </div>
     </section>
 
+    <!-- PORTFOLIO -->
+
     <section id="portfolio">
         <span class="etykieta">MOJE REALIZACJE</span>
         <h2>Wybrane projekty</h2>
 
-        <!-- PROJEKT 1 -->
+        <!-- NOVA RESIDENCE -->
 
         <article class="projekt">
 
@@ -118,7 +413,7 @@
 
         </article>
 
-        <!-- PROJEKT 2 -->
+        <!-- GREEN PARK RESIDENCE -->
 
         <article class="projekt projekt-green">
 
@@ -153,7 +448,7 @@
 
         </article>
 
-        <!-- PROJEKT 3 -->
+        <!-- AURELIA RESIDENCE -->
 
         <article class="projekt projekt-aurelia">
 
@@ -197,7 +492,7 @@
 
         </article>
 
-        <!-- PROJEKT 4 -->
+        <!-- VERTEX RESIDENCE -->
 
         <article class="projekt projekt-vertex">
 
@@ -242,6 +537,148 @@
             </div>
 
         </article>
+
+    </section>
+
+    <!-- OFERTA I CENNIK -->
+
+    <section id="oferta">
+
+        <span class="etykieta">OFERTA JP-WEBSTUDIO</span>
+
+        <h2>Wybierz swój pakiet.</h2>
+
+        <p class="oferta-wstep">
+            Od eleganckiej strony pojedynczej inwestycji
+            po zaawansowaną prezentację nieruchomości
+            z interaktywnym modelem 3D.
+            Rozwiązania dopasowane do potrzeb projektu.
+        </p>
+
+        <div class="pakiety">
+
+            <!-- BASIC -->
+
+            <article class="pakiet">
+
+                <span class="pakiet-numer">PAKIET 01</span>
+
+                <h3>Basic</h3>
+
+                <p class="pakiet-opis">
+                    Nowoczesna strona prezentująca inwestycję.
+                </p>
+
+                <div class="pakiet-cena">
+                    <small>Cena od</small>
+                    1 000 zł
+                </div>
+
+                <ul class="pakiet-lista">
+                    <li>Indywidualny projekt graficzny</li>
+                    <li>Responsywna strona internetowa</li>
+                    <li>Prezentacja inwestycji</li>
+                    <li>Galeria zdjęć</li>
+                    <li>Sekcja kontaktowa</li>
+                    <li>Podstawowa optymalizacja SEO</li>
+                    <li>Publikacja strony</li>
+                </ul>
+
+                <a href="#kontakt"
+                   class="pakiet-przycisk"
+                   data-pakiet="Basic">
+                    Zapytaj o pakiet →
+                </a>
+
+            </article>
+
+            <!-- PREMIUM -->
+
+            <article class="pakiet pakiet-premium">
+
+                <span class="pakiet-wyroznienie">
+                    POLECANY PAKIET
+                </span>
+
+                <span class="pakiet-numer">PAKIET 02</span>
+
+                <h3>Premium</h3>
+
+                <p class="pakiet-opis">
+                    Rozbudowana, interaktywna strona deweloperska.
+                </p>
+
+                <div class="pakiet-cena">
+                    <small>Cena od</small>
+                    1 500 zł
+                </div>
+
+                <ul class="pakiet-lista">
+                    <li>Wszystkie funkcje pakietu Basic</li>
+                    <li>Interaktywny katalog mieszkań</li>
+                    <li>Filtrowanie ofert</li>
+                    <li>Prezentacja cen i metraży</li>
+                    <li>Statusy dostępności mieszkań</li>
+                    <li>Interaktywne rzuty mieszkań</li>
+                    <li>Nowoczesne animacje</li>
+                </ul>
+
+                <a href="#kontakt"
+                   class="pakiet-przycisk"
+                   data-pakiet="Premium">
+                    Zapytaj o pakiet →
+                </a>
+
+            </article>
+
+            <!-- INTERACTIVE 3D -->
+
+            <article class="pakiet">
+
+                <span class="pakiet-numer">PAKIET 03</span>
+
+                <h3>Interactive 3D</h3>
+
+                <p class="pakiet-opis">
+                    Zaawansowana prezentacja inwestycji
+                    z interaktywnym modelem budynku.
+                </p>
+
+                <div class="pakiet-cena">
+                    <small>Cena od</small>
+                    3 000 zł
+                </div>
+
+                <ul class="pakiet-lista">
+                    <li>Wszystkie funkcje pakietu Premium</li>
+                    <li>Interaktywny model budynku 360°</li>
+                    <li>Wybór kondygnacji</li>
+                    <li>Interaktywny wybór mieszkań</li>
+                    <li>System ulubionych ofert</li>
+                    <li>Kalkulator kredytowy</li>
+                    <li>Zaawansowane efekty wizualne</li>
+                </ul>
+
+                <a href="#kontakt"
+                   class="pakiet-przycisk"
+                   data-pakiet="Interactive 3D">
+                    Zapytaj o pakiet →
+                </a>
+
+            </article>
+
+        </div>
+
+        <p class="oferta-info">
+            Podane ceny mają charakter orientacyjny.
+            Ostateczna wycena zależy od zakresu i złożoności projektu.
+            <br>
+            Domena, hosting, dodatkowe funkcje oraz późniejsze
+            aktualizacje wyceniane są osobno.
+            <br>
+            Realizacja i warunki współpracy wymagają
+            indywidualnego uzgodnienia.
+        </p>
 
     </section>
 
@@ -290,7 +727,7 @@
         <p>Rozwijam swoje umiejętności w projektowaniu i tworzeniu nowoczesnych stron internetowych, ze szczególnym uwzględnieniem branży nieruchomości.</p>
     </section>
 
-    <!-- KONTAKT -->
+    <!-- NOWY FORMULARZ KONTAKTOWY -->
 
     <section id="kontakt">
 
@@ -298,21 +735,70 @@
 
             <span class="etykieta">KONTAKT</span>
 
-            <h2>Stwórzmy coś wyjątkowego.</h2>
+            <h2>Porozmawiajmy o Twojej inwestycji.</h2>
 
-            <p>
-                Nowoczesny design, funkcjonalność
-                i indywidualne podejście do projektu.
-            </p>
+            <p>Opisz swój projekt i wybierz interesujący Cię pakiet.</p>
 
-            <a href="#portfolio" class="kontakt-przycisk">
-                Zobacz moje realizacje →
-            </a>
+            <form class="jp-form" id="jp-form" autocomplete="off">
 
-            <p class="kontakt-info">
-                Portfolio w trakcie rozwoju.
-                Dane kontaktowe pojawią się w przyszłości.
-            </p>
+                <p class="jp-note">
+                    Wersja demonstracyjna. Używaj wyłącznie fikcyjnych danych.
+                    Formularz nie wysyła wiadomości.
+                </p>
+
+                <div class="jp-form-row">
+
+                    <label>
+                        Imię i nazwisko
+                        <input type="text"
+                               placeholder="Jan Kowalski"
+                               required>
+                    </label>
+
+                    <label>
+                        Nazwa firmy
+                        <input type="text"
+                               placeholder="Nazwa dewelopera">
+                    </label>
+
+                </div>
+
+                <label>
+                    Adres e-mail
+                    <input type="email"
+                           placeholder="kontakt@example.com"
+                           required>
+                </label>
+
+                <label>
+                    Interesujący Cię pakiet
+
+                    <select id="jp-pakiet" required>
+                        <option value="">Wybierz pakiet</option>
+                        <option value="Basic">Basic — od 1 000 zł</option>
+                        <option value="Premium">Premium — od 1 500 zł</option>
+                        <option value="Interactive 3D">Interactive 3D — od 3 000 zł</option>
+                        <option value="Wycena indywidualna">Wycena indywidualna</option>
+                    </select>
+                </label>
+
+                <label>
+                    Opisz swoją inwestycję
+
+                    <textarea placeholder="Opowiedz o swoim projekcie..."
+                              required></textarea>
+                </label>
+
+                <button type="submit">
+                    Przetestuj formularz →
+                </button>
+
+                <p class="jp-note"
+                   id="jp-status"
+                   role="status"
+                   aria-live="polite"></p>
+
+            </form>
 
         </div>
 
@@ -328,9 +814,43 @@
 
     <script src="script.js"></script>
 
+    <!-- OBSŁUGA FORMULARZA -->
+
+    <script>
+
+        const formularz = document.getElementById('jp-form');
+        const wyborPakietu = document.getElementById('jp-pakiet');
+        const statusFormularza = document.getElementById('jp-status');
+
+        document.querySelectorAll('.pakiet-przycisk[data-pakiet]')
+            .forEach(przycisk => {
+
+                przycisk.addEventListener('click', () => {
+
+                    wyborPakietu.value = przycisk.dataset.pakiet;
+                    statusFormularza.textContent = '';
+
+                });
+
+            });
+
+        formularz.addEventListener('submit', event => {
+
+            event.preventDefault();
+
+            statusFormularza.textContent =
+                'Test zakończony pomyślnie. Żadna wiadomość nie została wysłana.';
+
+        });
+
+    </script>
+
     <!-- Cloudflare Web Analytics -->
-    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c3a1af348a994cd3a3acb94f6fc92767"}'></script>
-    <!-- End Cloudflare Web Analytics -->
+
+    <script type="module"
+            src="https://static.cloudflareinsights.com/beacon.min.js"
+            data-cf-beacon='{"token": "c3a1af348a994cd3a3acb94f6fc92767"}'>
+    </script>
 
 </body>
 </html>

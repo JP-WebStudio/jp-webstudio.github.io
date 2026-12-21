@@ -606,3 +606,16 @@ footer p {
         box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
     }
 }
+/* VERTEX RESIDENCE */
+
+.projekt-vertex {
+    width: 86%;
+    max-width: 1130px;
+    margin: 40px auto 0;
+}
+
+@media (max-width: 600px) {
+    .projekt-vertex {
+        width: 90%;
+    }
+}
